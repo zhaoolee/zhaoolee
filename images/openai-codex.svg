@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="76" viewBox="0 0 450 76" role="img">
+<title>OpenAI Codex for Open Source — Selected Maintainer · 2026</title>
+<style>
+svg{color:#1f2328}.card{fill:#fff;stroke:#d1d9e0}.title{fill:#1f2328}.sub{fill:#59636e}.arrow{stroke:#0969da}
+@media(prefers-color-scheme:dark){svg{color:#f0f6fc}.card{fill:#0d1117;stroke:#3d444d}.title{fill:#f0f6fc}.sub{fill:#a6b1bd}.arrow{stroke:#58a6ff}}
+</style>
+<rect class="card" x=".5" y=".5" width="449" height="75" rx="7"/>
+<g transform="translate(40 38) scale(.93)" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/><path transform="rotate(60)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/><path transform="rotate(120)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/><path transform="rotate(180)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/><path transform="rotate(240)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/><path transform="rotate(300)" d="M-6 3.464V-10.392L2 -15.011A9 9 0 0 1 15.27 -5.25"/></g>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<text class="title" x="78" y="33" font-size="17" font-weight="700" letter-spacing="-.35">OpenAI Codex for Open Source</text>
+<text class="sub" x="78" y="55" font-size="14">Selected Maintainer · 2026</text>
+</g>
+<path class="arrow" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M414 43l11-11m-10 0h10v10"/>
+</svg>

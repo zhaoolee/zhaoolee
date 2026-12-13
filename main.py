@@ -38,8 +38,10 @@ def main():
         raise RuntimeError("RSSHUB_ACCESS_KEY 未注入到环境变量（请在 workflow 的 env 中传入 secrets）")
 
     feeds = [
-        ("https://v2fy.com/feed/?allow=zhaoolee", 3),
-        ("https://fangyuanxiaozhan.com/feed/", 3),
+        ("https://zhaoolee.com/notes/index.xml", 3),
+        ("https://v2fy.com/feed/?allow=zhaoolee", 2),
+        ("https://fangyuanxiaozhan.com/feed/", 1),
+        
     ]
     
     all_info = []

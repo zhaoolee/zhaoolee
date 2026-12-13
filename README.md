@@ -2,7 +2,13 @@
 
 ![zhaoolee](https://readme-stats-fast.vercel.app/api?username=zhaoolee)
 
+<a href="https://developers.openai.com/community/codex-for-oss">
+  <img src="./images/openai-codex.svg" width="450" alt="OpenAI Codex for Open Source">
+</a>
 
+<a href="https://github.com/features/copilot">
+  <img src="./images/github-copilot.svg" width="450" alt="GitHub Copilot Pro">
+</a>
 
 ---start---
 
