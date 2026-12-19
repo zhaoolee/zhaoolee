@@ -14,14 +14,13 @@
 
 ## zhaoolee（老法师昭昭）的每日更新
 
-> 更新时间: 2026-12-19 22:47:28 | 本部分通过Github Actions抓取RSS自动更新，无意中实现了自动刷绿墙...
+> 更新时间: 2026-12-20 02:57:17 | 本部分通过Github Actions抓取RSS自动更新，无意中实现了自动刷绿墙...
 
 - [简单设计更好，开源版锤子便签发布简书2016皮肤](https://zhaoolee.com/notes/software/p-07a8fbf055beb28b12bb836e/)
 - [让简书与锤子便签合二为一](https://zhaoolee.com/notes/software/p-1f1c15f483c7305773640c6e/)
 - [让锤子便签面向互联网广播](https://zhaoolee.com/notes/software/p-e3420251b79316c3b0944f4b/)
 
-- [StickMe 隐私政策](https://v2fy.com/p/2026-09-05-stickme-privacy/)
-- [109_Opossum_负鼠_BQB](https://v2fy.com/p/109_opossum_%e8%b4%9f%e9%bc%a0_bqb/)
+
 
 - [用AI打磨软件](https://fangyuanxiaozhan.com/p/2026-06-16-11-38-56-use-ai-polish-the-software/)
 
